@@ -73,3 +73,5 @@ nupic/*py_region.*
 temp/
 docs/_build_html
 /src/nupic/support/nupic-site.xml
+config.bat
+node_modules
